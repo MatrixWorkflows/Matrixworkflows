@@ -75,24 +75,24 @@
     <path class="tile" d="M116,280 L126,285 L116,290 L106,285 Z" fill="#0c2e22"/>
     <path class="tile" d="M136,280 L146,285 L136,290 L126,285 Z" fill="#0c2e22"/>
     <path class="tile" d="M156,280 L166,285 L156,290 L146,285 Z" fill="#0c2e22"/>
-    <path class="tile" d="M176,280 L186,285 L176,290 L166,285 Z" fill="#0c2e22"/>
+    <g class="bar hot" style="animation-delay:0.252s"><path class="fl" d="M166,135.0 L176,140.0 L176,290 L166,285 Z" fill="#3b6b58"/><path class="fr" d="M186,135.0 L176,140.0 L176,290 L186,285 Z" fill="#579e82"/><path class="ft" d="M176,130.0 L186,135.0 L176,140.0 L166,135.0 Z" fill="#8dffd2"/></g>
     <path class="tile" d="M66,285 L76,290 L66,295 L56,290 Z" fill="#0c2e22"/>
     <path class="tile" d="M86,285 L96,290 L86,295 L76,290 Z" fill="#0c2e22"/>
     <path class="tile" d="M106,285 L116,290 L106,295 L96,290 Z" fill="#0c2e22"/>
     <path class="tile" d="M126,285 L136,290 L126,295 L116,290 Z" fill="#0c2e22"/>
     <path class="tile" d="M146,285 L156,290 L146,295 L136,290 Z" fill="#0c2e22"/>
-    <g class="bar hot" style="animation-delay:0.264s"><path class="fl" d="M156,140.0 L166,145.0 L166,295 L156,290 Z" fill="#3b6b58"/><path class="fr" d="M176,140.0 L166,145.0 L166,295 L176,290 Z" fill="#579e82"/><path class="ft" d="M166,135.0 L176,140.0 L166,145.0 L156,140.0 Z" fill="#8dffd2"/></g>
+    <path class="tile" d="M166,285 L176,290 L166,295 L156,290 Z" fill="#0c2e22"/>
     <path class="tile" d="M186,285 L196,290 L186,295 L176,290 Z" fill="#0c2e22"/>
     <path class="tile" d="M76,290 L86,295 L76,300 L66,295 Z" fill="#0c2e22"/>
     <path class="tile" d="M96,290 L106,295 L96,300 L86,295 Z" fill="#0c2e22"/>
     <path class="tile" d="M116,290 L126,295 L116,300 L106,295 Z" fill="#0c2e22"/>
-    <path class="tile" d="M136,290 L146,295 L136,300 L126,295 Z" fill="#0c2e22"/>
+    <g class="bar" style="animation-delay:0.260s"><path class="fl" d="M126,269.44444444444446 L136,274.44444444444446 L136,300 L126,295 Z" fill="#05261a"/><path class="fr" d="M146,269.44444444444446 L136,274.44444444444446 L136,300 L146,295 Z" fill="#083926"/><path class="ft" d="M136,264.44444444444446 L146,269.44444444444446 L136,274.44444444444446 L126,269.44444444444446 Z" fill="#0e5c3e"/></g>
     <path class="tile" d="M156,290 L166,295 L156,300 L146,295 Z" fill="#0c2e22"/>
     <path class="tile" d="M176,290 L186,295 L176,300 L166,295 Z" fill="#0c2e22"/>
     <path class="tile" d="M196,290 L206,295 L196,300 L186,295 Z" fill="#0c2e22"/>
     <path class="tile" d="M86,295 L96,300 L86,305 L76,300 Z" fill="#0c2e22"/>
     <path class="tile" d="M106,295 L116,300 L106,305 L96,300 Z" fill="#0c2e22"/>
-    <g class="bar" style="animation-delay:0.272s"><path class="fl" d="M116,274.44444444444446 L126,279.44444444444446 L126,305 L116,300 Z" fill="#05261a"/><path class="fr" d="M136,274.44444444444446 L126,279.44444444444446 L126,305 L136,300 Z" fill="#083926"/><path class="ft" d="M126,269.44444444444446 L136,274.44444444444446 L126,279.44444444444446 L116,274.44444444444446 Z" fill="#0e5c3e"/></g>
+    <path class="tile" d="M126,295 L136,300 L126,305 L116,300 Z" fill="#0c2e22"/>
     <path class="tile" d="M146,295 L156,300 L146,305 L136,300 Z" fill="#0c2e22"/>
     <path class="tile" d="M166,295 L176,300 L166,305 L156,300 Z" fill="#0c2e22"/>
     <path class="tile" d="M186,295 L196,300 L186,305 L176,300 Z" fill="#0c2e22"/>
@@ -277,19 +277,19 @@
     <path class="tile" d="M386,425 L396,430 L386,435 L376,430 Z" fill="#0c2e22"/>
     <path class="tile" d="M406,425 L416,430 L406,435 L396,430 Z" fill="#0c2e22"/>
     <path class="tile" d="M426,425 L436,430 L426,435 L416,430 Z" fill="#0c2e22"/>
-    <path class="tile" d="M446,425 L456,430 L446,435 L436,430 Z" fill="#0c2e22"/>
+    <g class="bar" style="animation-delay:1.048s"><path class="fl" d="M436,357.77777777777777 L446,362.77777777777777 L446,435 L436,430 Z" fill="#07432d"/><path class="fr" d="M456,357.77777777777777 L446,362.77777777777777 L446,435 L456,430 Z" fill="#0b6342"/><path class="ft" d="M446,352.77777777777777 L456,357.77777777777777 L446,362.77777777777777 L436,357.77777777777777 Z" fill="#12a06c"/></g>
     <path class="tile" d="M466,425 L476,430 L466,435 L456,430 Z" fill="#0c2e22"/>
     <path class="tile" d="M356,430 L366,435 L356,440 L346,435 Z" fill="#0c2e22"/>
     <path class="tile" d="M376,430 L386,435 L376,440 L366,435 Z" fill="#0c2e22"/>
     <path class="tile" d="M396,430 L406,435 L396,440 L386,435 Z" fill="#0c2e22"/>
     <path class="tile" d="M416,430 L426,435 L416,440 L406,435 Z" fill="#0c2e22"/>
-    <g class="bar" style="animation-delay:1.060s"><path class="fl" d="M426,362.77777777777777 L436,367.77777777777777 L436,440 L426,435 Z" fill="#07432d"/><path class="fr" d="M446,362.77777777777777 L436,367.77777777777777 L436,440 L446,435 Z" fill="#0b6342"/><path class="ft" d="M436,357.77777777777777 L446,362.77777777777777 L436,367.77777777777777 L426,362.77777777777777 Z" fill="#12a06c"/></g>
+    <g class="bar" style="animation-delay:1.060s"><path class="fl" d="M426,393.8888888888889 L436,398.8888888888889 L436,440 L426,435 Z" fill="#05261a"/><path class="fr" d="M446,393.8888888888889 L436,398.8888888888889 L436,440 L446,435 Z" fill="#083926"/><path class="ft" d="M436,388.8888888888889 L446,393.8888888888889 L436,398.8888888888889 L426,393.8888888888889 Z" fill="#0e5c3e"/></g>
     <path class="tile" d="M456,430 L466,435 L456,440 L446,435 Z" fill="#0c2e22"/>
     <path class="tile" d="M476,430 L486,435 L476,440 L466,435 Z" fill="#0c2e22"/>
     <path class="tile" d="M366,435 L376,440 L366,445 L356,440 Z" fill="#0c2e22"/>
     <path class="tile" d="M386,435 L396,440 L386,445 L376,440 Z" fill="#0c2e22"/>
     <path class="tile" d="M406,435 L416,440 L406,445 L396,440 Z" fill="#0c2e22"/>
-    <g class="bar" style="animation-delay:1.072s"><path class="fl" d="M416,398.8888888888889 L426,403.8888888888889 L426,445 L416,440 Z" fill="#05261a"/><path class="fr" d="M436,398.8888888888889 L426,403.8888888888889 L426,445 L436,440 Z" fill="#083926"/><path class="ft" d="M426,393.8888888888889 L436,398.8888888888889 L426,403.8888888888889 L416,398.8888888888889 Z" fill="#0e5c3e"/></g>
+    <path class="tile" d="M426,435 L436,440 L426,445 L416,440 Z" fill="#0c2e22"/>
     <path class="tile" d="M446,435 L456,440 L446,445 L436,440 Z" fill="#0c2e22"/>
     <path class="tile" d="M466,435 L476,440 L466,445 L456,440 Z" fill="#0c2e22"/>
     <path class="tile" d="M486,435 L496,440 L486,445 L476,440 Z" fill="#0c2e22"/>
@@ -319,13 +319,13 @@
     <path class="tile" d="M446,455 L456,460 L446,465 L436,460 Z" fill="#0c2e22"/>
     <path class="tile" d="M466,455 L476,460 L466,465 L456,460 Z" fill="#0c2e22"/>
     <path class="tile" d="M486,455 L496,460 L486,465 L476,460 Z" fill="#0c2e22"/>
-    <path class="tile" d="M506,455 L516,460 L506,465 L496,460 Z" fill="#0c2e22"/>
+    <g class="bar" style="animation-delay:1.216s"><path class="fl" d="M496,418.8888888888889 L506,423.8888888888889 L506,465 L496,460 Z" fill="#05261a"/><path class="fr" d="M516,418.8888888888889 L506,423.8888888888889 L506,465 L516,460 Z" fill="#083926"/><path class="ft" d="M506,413.8888888888889 L516,418.8888888888889 L506,423.8888888888889 L496,418.8888888888889 Z" fill="#0e5c3e"/></g>
     <path class="tile" d="M526,455 L536,460 L526,465 L516,460 Z" fill="#0c2e22"/>
     <path class="tile" d="M416,460 L426,465 L416,470 L406,465 Z" fill="#0c2e22"/>
     <path class="tile" d="M436,460 L446,465 L436,470 L426,465 Z" fill="#0c2e22"/>
     <path class="tile" d="M456,460 L466,465 L456,470 L446,465 Z" fill="#0c2e22"/>
     <path class="tile" d="M476,460 L486,465 L476,470 L466,465 Z" fill="#0c2e22"/>
-    <g class="bar" style="animation-delay:1.228s"><path class="fl" d="M486,423.8888888888889 L496,428.8888888888889 L496,470 L486,465 Z" fill="#05261a"/><path class="fr" d="M506,423.8888888888889 L496,428.8888888888889 L496,470 L506,465 Z" fill="#083926"/><path class="ft" d="M496,418.8888888888889 L506,423.8888888888889 L496,428.8888888888889 L486,423.8888888888889 Z" fill="#0e5c3e"/></g>
+    <path class="tile" d="M496,460 L506,465 L496,470 L486,465 Z" fill="#0c2e22"/>
     <path class="tile" d="M516,460 L526,465 L516,470 L506,465 Z" fill="#0c2e22"/>
     <path class="tile" d="M536,460 L546,465 L536,470 L526,465 Z" fill="#0c2e22"/>
     <path class="tile" d="M426,465 L436,470 L426,475 L416,470 Z" fill="#0c2e22"/>
@@ -396,5 +396,5 @@
 
   <rect x="34" y="589" width="678" height="2" fill="url(#groundFade)"/>
   <text x="34" y="625" font-size="16" fill="#00ff9c">18 contributions · 5 active days · peak 9 on 2026-03-02</text>
-  <text x="34" y="649" font-size="13" fill="#0f8f63">window 2025-12-28 → 2026-12-27 · snapshot 2026-12-27 · github graphql, zero hand-editing</text>
+  <text x="34" y="649" font-size="13" fill="#0f8f63">window 2025-12-29 → 2026-12-28 · snapshot 2026-12-28 · github graphql, zero hand-editing</text>
 </svg>
